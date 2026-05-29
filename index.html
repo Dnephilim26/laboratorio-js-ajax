@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratorio JavaScript y AJAX</title>
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>Laboratorio JavaScript y AJAX</h1>
+
+        <!-- ===================== -->
+        <!-- SECCIÓN JAVASCRIPT -->
+        <!-- ===================== -->
+
+        <h2>Ejercicios JavaScript</h2>
+
+        <!-- Ejercicio 1 -->
+        <div class="caja">
+            <h3>1. Detectar Palíndromo</h3>
+
+            <input type="text" id="palindromoInput"
+                placeholder="Escribe una palabra o frase">
+
+            <button onclick="verificarPalindromo()">
+                Verificar
+            </button>
+
+            <p id="resultadoPalindromo"></p>
+        </div>
+
+        <!-- Ejercicio 2 -->
+        <div class="caja">
+            <h3>2. Número Mayor</h3>
+
+            <input type="number" id="numero1"
+                placeholder="Primer número">
+
+            <input type="number" id="numero2"
+                placeholder="Segundo número">
+
+            <button onclick="numeroMayor()">
+                Comparar
+            </button>
+
+            <p id="resultadoMayor"></p>
+        </div>
+
+        <!-- Ejercicio 3 -->
+        <div class="caja">
+            <h3>3. Mostrar Vocales</h3>
+
+            <input type="text" id="fraseVocales"
+                placeholder="Escribe una frase">
+
+            <button onclick="mostrarVocales()">
+                Mostrar Vocales
+            </button>
+
+            <p id="resultadoVocales"></p>
+        </div>
+
+        <!-- Ejercicio 4 -->
+        <div class="caja">
+            <h3>4. Contar Vocales</h3>
+
+            <input type="text" id="fraseConteo"
+                placeholder="Escribe una frase">
+
+            <button onclick="contarVocales()">
+                Contar Vocales
+            </button>
+
+            <p id="resultadoConteo"></p>
+        </div>
+
+        <!-- ===================== -->
+        <!-- SECCIÓN AJAX -->
+        <!-- ===================== -->
+
+        <h2>Ejercicios AJAX</h2>
+
+        <div class="caja">
+
+            <label>URL:</label>
+
+            <input type="text" id="urlInput">
+
+            <button onclick="mostrarContenido()">
+                Mostrar Contenidos
+            </button>
+
+            <h3>Contenidos</h3>
+            <div id="contenidos"></div>
+
+            <h3>Estado de la petición</h3>
+            <div id="estado"></div>
+
+            <h3>Cabeceras HTTP</h3>
+            <div id="cabeceras"></div>
+
+            <h3>Código de estado</h3>
+            <div id="codigoEstado"></div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
